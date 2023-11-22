@@ -34,6 +34,9 @@ define start(argc: integer, argv: array): integer as
         output(r)
 ```
 
+O compilador, ou o ambiente de tempo de execução, deve detectar que a quantidade de chamadas recursivas derivadas da definição da função `fibonacci()` é ineficiente.
+A partir dessa inferencia, deve apresentar ao usuário uma estimativa da complexidade em tempo e em memória e, possivelmente, sugerir uma técnica de projeto de algoritmos adequada para tornar a função mais eficiente.
+
 ## Inspirações
 
   1. https://github.com/pervognsen/bitwise

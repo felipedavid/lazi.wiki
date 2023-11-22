@@ -23,11 +23,15 @@ Linguagem destinada ao desenvolvimento de aplicações eficientes com possibilid
 define fibonacci(n: integer): integer as
     if (n < 2) then
         return 1
-    return (fibonacci(n - 1) + fibonacci(n - 2))
+    return fibonacci(n - 1) + fibonacci(n - 2)
 
 define start(argc: integer, argv: array): integer as
-    a: integer(5)
-    a <- fibonacci(a)
+    n: integer
+    r: integer
+    if (argc > 1) then
+        n <- argv[1] as integer
+        r <- fibonacci(n)
+        output(r)
 ```
 
 ## Inspirações
